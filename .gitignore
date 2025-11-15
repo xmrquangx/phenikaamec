@@ -1,0 +1,20 @@
+# Bỏ qua file config chứa mật khẩu database
+wp-config.php
+
+# Bỏ qua thư mục media
+wp-content/uploads/
+
+# Bỏ qua các thư mục cache và file log
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+*.log
+debug.log
+
+# Bỏ qua các file hệ thống của HĐH
+.DS_Store
+Thumbs.db
+
+# Bỏ qua các thư mục cài đặt
+node_modules/
+vendor/
